@@ -1,0 +1,61 @@
+body{
+    text-align: center;
+    background-color: gainsboro;
+}
+.modal{
+    margin-left: 70px;
+    position: absolute;
+    background-color: white;
+    width: 300px;
+    padding: 10px;
+    border-radius: 15px;
+    left: 30%;
+    top: 20%;
+}
+.openBtn{
+    margin-top: 15%;
+    width: 100px;
+    padding: 10px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+.inp1{
+    border-radius: 5px;
+    padding: 5px;
+    width: 200px;
+}
+.inp2{
+    border-radius: 5px;
+    padding: 5px;
+    width: 200px;
+}
+.kirish{
+    border-radius: 7px;
+    border: none;
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    width: 200px;
+}
+.register{
+    border-radius: 7px;
+    border: none;
+    background-color:  rgba(0, 17, 255, 0.292);
+    color: rgb(0, 55, 255);
+    padding: 5px;
+    width: 200px;
+}
+h5{
+    color: rgb(0, 55, 255);
+}
+#h5{
+    color: rgba(128, 128, 128, 0.447);
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hidden{
+    display: none;
+}
